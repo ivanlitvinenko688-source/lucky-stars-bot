@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucky Stars ⭐</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 18px 14px 100px;
+  background: radial-gradient(ellipse at top,#301078,#100727 55%,#080416);
+  color: white;
+  font-family: Arial,sans-serif;
+}
+header { text-align:center; padding:20px 0; }
+.logo {
+  font-size:38px;
+  font-weight:900;
+  color:#ffd43b;
+  text-shadow:0 0 18px #ff9d00;
+}
+.subtitle { color:#d7c4ff; margin-top:8px; }
+.top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin:15px 0 22px;
+}
+.balance,.profile {
+  border:1px solid #a44cff;
+  background:#211044;
+  border-radius:30px;
+  padding:14px;
+  font-weight:bold;
+}
+.balance { color:#ffd83e; flex:1; }
+.profile { color:white; }
+.section-title {
+  font-size:25px;
+  font-weight:bold;
+  margin:25px 3px 14px;
+}
+.reward {
+  background:linear-gradient(120deg,#4211a0,#190c49);
+  border:2px solid #d84cff;
+  border-radius:20px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 0 15px #792bff;
+}
+.reward .gift { font-size:58px; }
+.reward h2 { color:#ffdc49; margin:8px; }
+.reward p { color:#e5d8ff; }
+button {
+  border:0;
+  border-radius:30px;
+  padding:13px 28px;
+  background:linear-gradient(#ffe45a,#ffad00);
+  color:#351400;
+  font-size:17px;
+  font-weight:bold;
+}
+.games {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+.game {
+  overflow:hidden;
+  border:2px solid #a72cff;
+  border-radius:19px;
+  background:linear-gradient(145deg,#42147b,#160b39);
+  text-align:center;
+  min-height:150px;
+}
+.picture {
+  height:120px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:65px;
+  background:radial-gradient(circle,#7135c9,#211044);
+}
+.game-name {
+  padding:13px 5px;
+  font-size:17px;
+  font-weight:bold;
+  background:#200c43;
+}
+.shortcuts {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:18px;
+}
+.shortcut {
+  padding:19px 8px;
+  text-align:center;
+  border:1px solid #b33aff;
+  border-radius:17px;
+  background:linear-gradient(140deg,#5919a5,#230c52);
+  font-weight:bold;
+  font-size:17px;
+}
+nav {
+  position:fixed;
+  bottom:8px;
+  left:10px;
+  right:10px;
+  display:flex;
+  justify-content:space-around;
+  background:#201044;
+  border:1px solid #a64bff;
+  border-radius:25px;
+  padding:15px 3px;
+  box-shadow:0 0 20px #6e28d9;
+}
+nav span {
+  text-align:center;
+  font-size:12px;
+  color:#d9c5ff;
+}
+nav b { display:block; font-size:22px; margin-bottom:5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">⭐ LUCKY STARS ⭐</div>
+  <div class="subtitle">YOUR LUCKY WORLD</div>
+</header>
+
+<div class="top">
+  <div class="balance">⭐ Баланс: 0</div>
+  <div class="profile">👤 Профиль</div>
+</div>
+
+<div class="reward">
+  <div class="gift">🎁</div>
+  <h2>ЕЖЕДНЕВНЫЕ НАГРАДЫ</h2>
+  <p>Получай награды каждый день!</p>
+  <button>⭐ Получить</button>
+</div>
+
+<div class="section-title">🎮 Игры</div>
+
+<div class="games">
+  <div class="game">
+    <div class="picture">⚔️</div>
+    <div class="game-name">Улучшение</div>
+  </div>
+  <div class="game">
+    <div class="picture">🐮</div>
+    <div class="game-name">Коровка</div>
+  </div>
+  <div class="game">
+    <div class="picture">🎁</div>
+    <div class="game-name">Кейсы</div>
+  </div>
+  <div class="game">
+    <div class="picture">⭐</div>
+    <div class="game-name">Звёзды</div>
+  </div>
+</div>
+
+<div class="shortcuts">
+  <div class="shortcut">🏆<br>Задания</div>
+  <div class="shortcut">🎁<br>Бонусы</div>
+</div>
+
+<nav>
+  <span><b>🏠</b>Главная</span>
+  <span><b>🎮</b>Игры</span>
+  <span><b>🏆</b>Задания</span>
+  <span><b>👤</b>Профиль</span>
+</nav>
+
+</body>
+  </html>
+  
