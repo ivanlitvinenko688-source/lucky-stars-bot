@@ -1,0 +1,302 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --bg: #160609;
+  --panel: #300b12;
+  --panel-light: #50101c;
+  --red: #d91f38;
+  --red-light: #ff4054;
+  --gold: #ffd36a;
+  --gold-light: #ffe9a6;
+  --white: #fff8f4;
+  --muted: #c5a3a5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 0%, #731523 0%, transparent 55%),
+    radial-gradient(ellipse at 0% 65%, #3d0b17 0%, transparent 45%),
+    var(--bg);
+  color: var(--white);
+  font-family: 'Nunito', Arial, sans-serif;
+  padding-bottom: 100px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+  padding: 18px 16px 30px;
+}
+
+/* ШАПКА */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: var(--gold);
+  text-shadow: 0 0 18px #ffb52b77;
+}
+
+.profile {
+  width: 45px;
+  height: 45px;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #a92539, #470b18);
+  border: 1px solid #e5a05b;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  color: white;
+}
+
+/* БАЛАНС */
+
+.balance {
+  position: relative;
+  overflow: hidden;
+  padding: 21px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #681525, #2d0b14);
+  border: 1px solid #bd7a42;
+  box-shadow: 0 8px 25px #0008, inset 0 1px #ffffff20;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.balance::after {
+  content: "★";
+  position: absolute;
+  right: 18px;
+  top: 0;
+  font-size: 85px;
+  color: #ffd36a18;
+}
+
+.balance-label {
+  color: #e6c6c7;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.balance-amount {
+  color: var(--gold);
+  font-size: 32px;
+  font-weight: 900;
+  margin-top: 4px;
+  text-shadow: 0 0 12px #e8b14c66;
+}
+
+/* ЕЖЕДНЕВНАЯ НАГРАДА */
+
+.daily {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 19px 15px;
+  min-height: 115px;
+  border-radius: 21px;
+  border: 1px solid #e3ad5c;
+  background: linear-gradient(115deg, #a52943, #671326 70%, #350b16);
+  box-shadow: 0 8px 25px #0007;
+  margin-bottom: 27px;
+}
+
+.daily-content {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+}
+
+.daily h2 {
+  font-size: 16px;
+  font-weight: 900;
+  color: #fff3d5;
+  margin-bottom: 6px;
+}
+
+.daily p {
+  font-size: 12px;
+  color: #f2d6d7;
+}
+
+.daily-button {
+  position: relative;
+  z-index: 2;
+  border: 1px solid #fff0a2;
+  border-radius: 13px;
+  padding: 11px 12px;
+  background: linear-gradient(145deg, #fff0b4, #df9633);
+  color: #4b1710;
+  font-size: 12px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+/* ИГРЫ */
+
+.section-title {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--gold);
+  margin: 27px 2px 16px;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.game-card {
+  overflow: hidden;
+  min-width: 0;
+  border-radius: 21px;
+  border: 1px solid #a34250;
+  background: linear-gradient(150deg, #651a2a, #290b14 85%);
+  box-shadow: 0 8px 20px #0008, inset 0 1px #ffffff15;
+  transition: transform .2s, border-color .2s;
+}
+
+.game-card:active {
+  transform: scale(.97);
+}
+
+.game-card:hover {
+  border-color: var(--gold);
+}
+
+.game-art {
+  height: 140px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse, #d34a5c55, transparent 75%);
+}
+
+.game-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.game-info {
+  padding: 12px;
+  background: linear-gradient(transparent, #250a13 20%);
+}
+
+.game-info h3 {
+  color: #ffe0a0;
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.game-info p {
+  color: #d9b8bd;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.game-button {
+  width: 100%;
+  margin-top: 11px;
+  padding: 9px;
+  border-radius: 11px;
+  color: #4b1710;
+  background: linear-gradient(135deg, #ffe69b, #e8a43b);
+  font-weight: 900;
+  border: 0;
+}
+
+/* НИЖНЕЕ МЕНЮ */
+
+.bottom-menu {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 8px calc(12px + env(safe-area-inset-bottom));
+  background: #250b13f5;
+  border-top: 1px solid #9d394b;
+  backdrop-filter: blur(15px);
+  z-index: 20;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  color: #c5a3a9;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.menu-item.active {
+  color: var(--gold);
+  text-shadow: 0 0 12px #e9b14b88;
+}
+
+.menu-icon {
+  font-size: 22px;
+}
+
+/* ТЕЛЕФОНЫ */
+
+@media (max-width: 360px) {
+  .container {
+    padding-left: 11px;
+    padding-right: 11px;
+  }
+
+  .game-art {
+    height: 115px;
+  }
+
+  .daily h2 {
+    font-size: 14px;
+  }
+
+  .daily-button {
+    padding: 10px;
+  }
+}
