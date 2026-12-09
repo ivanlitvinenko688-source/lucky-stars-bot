@@ -3,7 +3,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080014">
 <title>Lucky Stars ⭐</title>
 
 <style>
@@ -11,143 +12,69 @@
   box-sizing: border-box;
 }
 
-body {
+:root {
+  --width: min(100vw, 691px);
+  --scale: calc(var(--width) / 691);
+  --menu-height: calc(118 * var(--scale));
+}
+
+html, body {
   margin: 0;
-  background: #100000;
-  color: white;
-  font-family: Arial, sans-serif;
+  padding: 0;
+  background: #080014;
+  overflow-x: hidden;
 }
 
-header {
-  padding: 15px;
-  background: #210000;
-  border-bottom: 1px solid #ff3030;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+body {
+  padding-bottom: calc(var(--menu-height) + env(safe-area-inset-bottom));
 }
 
-.logo {
-  font-size: 22px;
-  font-weight: 900;
-  color: #ff3939;
-}
-
-.balance {
-  background: #380000;
-  border: 1px solid #ff3030;
-  border-radius: 25px;
-  padding: 10px;
-  font-size: 14px;
-}
-
-.top-button {
-  background: linear-gradient(135deg,#ff2424,#a00000);
-  color: white;
-  border: 0;
-  border-radius: 25px;
-  padding: 12px;
-  font-weight: bold;
-}
-
-.content {
-  padding-bottom: 100px;
-  overflow-y: auto;
-}
-
-.picture {
-  width: 100%;
-  aspect-ratio: 0.52;
+/* Основная фотография */
+.photo {
+  width: var(--width);
+  height: calc(1340 * var(--scale));
+  margin: 0 auto;
   overflow: hidden;
-  position: relative;
-  background: #150000;
 }
 
-.picture img {
-  position: absolute;
+.photo img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 30%;
+  height: auto;
 }
 
+/* Закреплённая нижняя панель */
 .bottom-menu {
   position: fixed;
+  z-index: 100;
   bottom: 0;
-  left: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: var(--width);
+  height: calc(var(--menu-height) + env(safe-area-inset-bottom));
+  overflow: hidden;
+  background: #080014;
+}
+
+.bottom-menu img {
+  position: absolute;
   width: 100%;
-  height: 82px;
-  background: linear-gradient(135deg,#330000,#130000);
-  border-top: 2px solid #ff3030;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  z-index: 1000;
-  box-shadow: 0 -5px 25px #ff000055;
-}
-
-.menu-item {
-  flex: 1;
-  text-align: center;
-  color: white;
-  font-size: 13px;
-  padding: 12px 2px;
-}
-
-.menu-item span {
-  display: block;
-  font-size: 25px;
-  margin-bottom: 5px;
-}
-
-.menu-item.active {
-  color: #ff4545;
-  text-shadow: 0 0 12px red;
+  height: auto;
+  left: 0;
+  top: calc(-1340 * var(--scale));
 }
 </style>
 </head>
 
 <body>
 
-<header>
-  <div class="logo">⭐ Lucky Stars</div>
+<div class="photo">
+  <img src="lucky-screen-1.webp" alt="Lucky Stars">
+</div>
 
-  <div class="balance">
-    🟢 Онлайн: 0<br>
-    Баланс: ⭐ 0
-  </div>
-
-  <button class="top-button">Профиль</button>
-</header>
-
-<main class="content">
-  <div class="picture">
-    <img src="lucky-screen-1.webp"
-         alt="Lucky Stars">
-  </div>
-</main>
-
-<nav class="bottom-menu">
-  <div class="menu-item active">
-    <span>🎮</span>
-    Игры
-  </div>
-
-  <div class="menu-item">
-    <span>🎁</span>
-    Кейсы
-  </div>
-
-  <div class="menu-item">
-    <span>🏆</span>
-    Задания
-  </div>
-
-  <div class="menu-item">
-    <span>🎀</span>
-    Бонусы
-  </div>
-</nav>
+<div class="bottom-menu">
+  <img src="lucky-screen-1.webp" alt="">
+</div>
 
 </body>
 </html>
