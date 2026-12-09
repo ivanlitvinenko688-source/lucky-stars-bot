@@ -3,8 +3,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#080014">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#080000">
 <title>Lucky Stars ⭐</title>
 
 <style>
@@ -12,68 +12,66 @@
   box-sizing: border-box;
 }
 
-:root {
-  --width: min(100vw, 691px);
-  --scale: calc(var(--width) / 691);
-  --menu-height: calc(118 * var(--scale));
-}
-
 html, body {
   margin: 0;
   padding: 0;
-  background: #080014;
-  overflow-x: hidden;
+  width: 100%;
+  min-height: 100%;
+  background: #080000;
 }
 
 body {
-  padding-bottom: calc(var(--menu-height) + env(safe-area-inset-bottom));
+  overflow-x: hidden;
+  padding-bottom: calc(80px + env(safe-area-inset-bottom));
 }
 
-/* Основная фотография */
-.photo {
-  width: var(--width);
-  height: calc(1340 * var(--scale));
-  margin: 0 auto;
-  overflow: hidden;
-}
-
-.photo img {
+/* Основная картинка */
+.main-image {
   display: block;
   width: 100%;
   height: auto;
 }
 
-/* Закреплённая нижняя панель */
+/* Нижнее закреплённое меню */
 .bottom-menu {
   position: fixed;
-  z-index: 100;
+  z-index: 999;
   bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: var(--width);
-  height: calc(var(--menu-height) + env(safe-area-inset-bottom));
-  overflow: hidden;
-  background: #080014;
+  left: 0;
+  width: 100%;
+  background: #080000;
+  padding-bottom: env(safe-area-inset-bottom);
 }
 
 .bottom-menu img {
-  position: absolute;
+  display: block;
   width: 100%;
   height: auto;
-  left: 0;
-  top: calc(-1340 * var(--scale));
+}
+
+/* Убираем выделение картинок */
+img {
+  user-select: none;
+  -webkit-user-drag: none;
 }
 </style>
 </head>
 
 <body>
 
-<div class="photo">
-  <img src="lucky-screen-1.webp" alt="Lucky Stars">
-</div>
+<!-- Основная страница -->
+<img
+  class="main-image"
+  src="lucky-red-page.png"
+  alt="Lucky Stars"
+>
 
+<!-- Закреплённое нижнее меню -->
 <div class="bottom-menu">
-  <img src="lucky-screen-1.webp" alt="">
+  <img
+    src="lucky-red-menu.png"
+    alt="Меню"
+  >
 </div>
 
 </body>
