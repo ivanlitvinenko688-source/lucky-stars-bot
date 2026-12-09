@@ -29,10 +29,10 @@ body {
   padding-bottom: calc(var(--menu-height) + env(safe-area-inset-bottom));
 }
 
-/* Основная фотография */
+/* Основная фотография — обрезаем статус-бар сверху */
 .photo {
   width: var(--width);
-  height: calc(1340 * var(--scale));
+  height: calc(1285 * var(--scale));
   margin: 0 auto;
   overflow: hidden;
 }
@@ -41,6 +41,7 @@ body {
   display: block;
   width: 100%;
   height: auto;
+  transform: translateY(calc(-55 * var(--scale)));
 }
 
 /* Закреплённая нижняя панель */
